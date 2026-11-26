@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "My therapist says I use humour to deflect, so in conclusion, the Wi-Fi password is still password123."
+LINE = "My therapist says I use humour to deflect, so in conclusion: the Wi-Fi password is still password123, and so is my childhood trauma."
 
 
 def main():
